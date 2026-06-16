@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="32%" cy="22%" r="100%">
+      <stop offset="0%" stop-color="#161e34"/>
+      <stop offset="55%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#06080f"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0%" stop-color="#4f7cff"/>
+      <stop offset="32%" stop-color="#8c5af0"/>
+      <stop offset="64%" stop-color="#e8556d"/>
+      <stop offset="100%" stop-color="#ffb86b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f7cff"/>
+      <stop offset="100%" stop-color="#8c5af0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <radialGradient id="blueBlob" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b6c8ff" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#b6c8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleBlob" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4c5ff" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#d4c5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkBlob" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd6e0" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#ffd6e0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenBlob" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c3f2dc" stop-opacity="0.4"/>
+      <stop offset="70%" stop-color="#c3f2dc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1280" height="460" fill="url(#bg)"/>
+
+  <!-- faint grid -->
+  <g stroke="#9fb4ff" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 115H1280M0 230H1280M0 345H1280"/>
+    <path d="M160 0V460M320 0V460M480 0V460M640 0V460M800 0V460M960 0V460M1120 0V460"/>
+  </g>
+
+  <!-- ambient color blobs -->
+  <circle cx="120" cy="70" r="220" fill="url(#blueBlob)"/>
+  <circle cx="1180" cy="420" r="240" fill="url(#purpleBlob)"/>
+  <circle cx="980" cy="60" r="180" fill="url(#pinkBlob)"/>
+  <circle cx="240" cy="430" r="200" fill="url(#greenBlob)"/>
+
+  <!-- orbital system (right) -->
+  <g transform="translate(960 230)" stroke-width="1.5" fill="none">
+    <ellipse rx="250" ry="250" stroke="#7f9cff" stroke-opacity="0.28"/>
+    <ellipse rx="180" ry="180" stroke="#a98cff" stroke-opacity="0.32"/>
+    <ellipse rx="110" ry="110" stroke="#ff9bb0" stroke-opacity="0.30"/>
+    <!-- sun / core -->
+    <circle r="26" fill="url(#accent)" stroke="none"/>
+    <circle r="26" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+    <!-- planets -->
+    <circle cx="110" cy="-6" r="9" fill="#ffb86b" stroke="none" filter="url(#soft)"/>
+    <circle cx="110" cy="-6" r="6" fill="#ffd6a0" stroke="none"/>
+    <circle cx="-150" cy="100" r="11" fill="#e8556d" stroke="none" filter="url(#soft)"/>
+    <circle cx="-150" cy="100" r="7" fill="#ff9bb0" stroke="none"/>
+    <circle cx="60" cy="-242" r="8" fill="#8c5af0" stroke="none" filter="url(#soft)"/>
+    <circle cx="60" cy="-242" r="5" fill="#c3b0ff" stroke="none"/>
+  </g>
+
+  <!-- left: wordmark + copy -->
+  <g transform="translate(96 120)">
+    <!-- status pill -->
+    <g>
+      <rect x="0" y="0" width="270" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <circle cx="20" cy="17" r="5" fill="#2ea66c"/>
+      <text x="36" y="22" fill="#c7cede" font-size="14" font-weight="500" letter-spacing="0.3">100% client-side · no accounts</text>
+    </g>
+
+    <text x="-3" y="150" font-size="118" font-weight="800" letter-spacing="-3" fill="url(#brand)">Orbit</text>
+
+    <text x="2" y="200" font-size="24" font-weight="500" fill="#e7ebf5">A calm, 3D-inspired to-do app</text>
+    <text x="2" y="234" font-size="24" font-weight="500" fill="#9aa3b7">that lives entirely in your browser.</text>
+
+    <!-- feature chips -->
+    <g transform="translate(0 270)" font-size="15" font-weight="600" fill="#dfe4f0">
+      <g>
+        <rect width="150" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.10"/>
+        <text x="22" y="24">Local-first</text>
+      </g>
+      <g transform="translate(166 0)">
+        <rect width="156" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.10"/>
+        <text x="22" y="24">Dark / Light</text>
+      </g>
+      <g transform="translate(338 0)">
+        <rect width="190" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.10"/>
+        <text x="22" y="24">Google Calendar</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- right: glass task card -->
+  <g transform="translate(792 92)">
+    <rect width="392" height="276" rx="20" fill="#0d1426" fill-opacity="0.72"/>
+    <rect width="392" height="276" rx="20" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.16"/>
+    <rect x="0.5" y="0.5" width="391" height="6" rx="3" fill="url(#brand)" fill-opacity="0.95"/>
+
+    <text x="28" y="50" fill="#aeb6c9" font-size="13" font-weight="600" letter-spacing="1.5">TODAY · 3 TASKS</text>
+
+    <!-- row 1 (done) -->
+    <g transform="translate(24 70)">
+      <rect width="344" height="52" rx="12" fill="#ffffff" fill-opacity="0.04"/>
+      <circle cx="30" cy="26" r="11" fill="#2ea66c"/>
+      <path d="M25 26l4 4 7-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="56" y="31" fill="#828aa0" font-size="16" text-decoration="line-through">Ship the landing page</text>
+      <text x="296" y="31" fill="#6f7892" font-size="13">9:00</text>
+    </g>
+
+    <!-- row 2 -->
+    <g transform="translate(24 130)">
+      <rect width="344" height="52" rx="12" fill="#ffffff" fill-opacity="0.06"/>
+      <circle cx="30" cy="26" r="11" fill="none" stroke="#7f9cff" stroke-width="2"/>
+      <text x="56" y="31" fill="#eef1f8" font-size="16" font-weight="500">Review pull requests</text>
+      <rect x="270" y="16" width="74" height="20" rx="10" fill="#4f7cff" fill-opacity="0.18"/>
+      <text x="307" y="30" fill="#9db8ff" font-size="12" font-weight="600" text-anchor="middle">14:30</text>
+    </g>
+
+    <!-- row 3 -->
+    <g transform="translate(24 190)">
+      <rect width="344" height="52" rx="12" fill="#ffffff" fill-opacity="0.06"/>
+      <circle cx="30" cy="26" r="11" fill="none" stroke="#ff9bb0" stroke-width="2"/>
+      <text x="56" y="31" fill="#eef1f8" font-size="16" font-weight="500">Call the team</text>
+      <rect x="270" y="16" width="74" height="20" rx="10" fill="#e8556d" fill-opacity="0.18"/>
+      <text x="307" y="30" fill="#ff9bb0" font-size="12" font-weight="600" text-anchor="middle">17:00</text>
+    </g>
+  </g>
+</svg>
